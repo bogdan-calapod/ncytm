@@ -890,6 +890,8 @@ fn run_player_thread(
                     }
                     events.trigger();
                 }
+                // Close the audio device when idle so the speakers aren't kept open
+                player.release_if_idle();
             }
             Err(std::sync::mpsc::RecvTimeoutError::Disconnected) => {
                 dlog("Command channel closed");

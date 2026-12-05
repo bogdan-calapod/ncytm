@@ -22,6 +22,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Optional floating album-art thumbnail near the statusbar, enabled with the
   `status_cover` config key (size configurable via `status_cover_size`).
   Requires a graphics-capable terminal (Kitty or iTerm2)
+- Release the audio output device when idle: it is opened only when playing,
+  closed ~2s after playback stops and after 30s of being paused. Resuming a
+  long pause reopens the device and continues from the same position
 
 ### Changed
 
