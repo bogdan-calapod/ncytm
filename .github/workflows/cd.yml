@@ -31,7 +31,7 @@ jobs:
             target: x86_64-apple-darwin
             features: '--no-default-features --features pancurses_backend,media_control'
           - build_target: macos-aarch64
-            os: macos-14
+            os: macos-15
             target: aarch64-apple-darwin
             features: '--no-default-features --features pancurses_backend,media_control'
     steps:
